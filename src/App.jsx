@@ -3,6 +3,7 @@ import Hero from './components/Hero'
 import Menu from './components/Menu'
 import About from './components/About'
 import Location from './components/Location'
+import Footer from './components/Footer'
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <Menu />
       <About />
       <Location />
+      <Footer />
     </div>
   )
 }
