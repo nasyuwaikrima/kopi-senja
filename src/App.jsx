@@ -1,9 +1,13 @@
+import Nav from "./components/Nav";
+import Hero from "./components/Hero";
+
 function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center">
-      <p className="font-mono text-teal">// setup done, hero incoming</p>
+    <div className="min-h-screen">
+      <Nav />
+      <Hero />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
