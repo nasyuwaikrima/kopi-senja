@@ -1,7 +1,8 @@
-import Nav from "./components/Nav";
-import Hero from "./components/Hero";
-import Menu from "./components/Menu";
-import About from "./components/About";
+import Nav from './components/Nav'
+import Hero from './components/Hero'
+import Menu from './components/Menu'
+import About from './components/About'
+import Location from './components/Location'
 
 function App() {
   return (
@@ -10,8 +11,9 @@ function App() {
       <Hero />
       <Menu />
       <About />
+      <Location />
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
