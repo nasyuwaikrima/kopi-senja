@@ -1,16 +1,199 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# ☕ Kopi Senja
 
-Currently, two official plugins are available:
+**Landing page modern untuk kedai kopi lokal**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Contoh project UMKM — dirancang dari nol dengan identitas visual custom, bukan template generik.
 
-## React Compiler
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![License](https://img.shields.io/badge/License-MIT-gray)](#-lisensi)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📖 Tentang Project
+
+**Kopi Senja** adalah landing page satu halaman untuk kedai kopi fiktif, dibuat sebagai portfolio piece untuk menunjukkan pendekatan desain-ke-kode untuk klien UMKM. Fokusnya: identitas visual yang hangat dan khas, struktur konten yang jelas, dan pengalaman yang mulus di semua ukuran layar.
+
+## ✨ Fitur
+
+
+|
+ Fitur 
+|
+ Deskripsi 
+|
+|
+---
+|
+---
+|
+|
+ 🎨 
+**
+Desain custom
+**
+|
+ Palet warna & tipografi dirancang khusus (DM Serif Display, Inter, Caveat) — bukan template Tailwind bawaan 
+|
+|
+ 📱 
+**
+Fully responsive
+**
+|
+ Nav horizontal di desktop, hamburger menu slide-down di mobile 
+|
+|
+ 🍵 
+**
+Menu interaktif
+**
+|
+ Daftar menu dikelompokkan per kategori dengan gaya "papan menu" bergaris titik-titik 
+|
+|
+ 📍 
+**
+Info lokasi & jam buka
+**
+|
+ Alamat, jam operasional, dan peta lokasi 
+|
+|
+ 💬 
+**
+CTA kontak langsung
+**
+|
+ Link WhatsApp, Instagram, dan Email siap klik 
+|
+
+## 📸 Screenshot
+
+<div align="center">
+
+### Desktop
+![Desktop preview](public/screenshot-desktop.png)
+
+### Mobile
+<img src="public/screenshot-mobile.png" alt="Mobile preview" width="320" />
+
+</div>
+
+## 🛠️ Tech Stack
+
+
+|
+ Kategori 
+|
+ Tools 
+|
+|
+---
+|
+---
+|
+|
+ Framework 
+|
+[
+React 19
+](
+https://react.dev/
+)
+|
+|
+ Build Tool 
+|
+[
+Vite 7
+](
+https://vitejs.dev/
+)
+|
+|
+ Styling 
+|
+[
+Tailwind CSS v4
+](
+https://tailwindcss.com/
+)
+|
+|
+ Font 
+|
+ Google Fonts — DM Serif Display, Inter, Caveat 
+|
+|
+ Linting 
+|
+ ESLint 
+|
+
+## 🚀 Menjalankan Secara Lokal
+
+```bash
+# clone repo
+git clone https://github.com/nasyuwaikrima/kopi-senja.git
+cd kopi-senja
+
+# install dependencies
+npm install
+
+# jalankan dev server
+npm run dev
+```
+
+Buka `http://localhost:5173` di browser.
+
+### Build untuk production
+
+```bash
+npm run build
+```
+
+## 📁 Struktur Project
+
+kopi-senja/
+├── public/
+│ └── kopisenja.png
+├── src/
+│ ├── components/
+│ │ ├── Nav.jsx
+│ │ ├── Hero.jsx
+│ │ ├── Menu.jsx
+│ │ ├── About.jsx
+│ │ ├── Location.jsx
+│ │ └── Footer.jsx
+│ ├── App.jsx
+│ ├── index.css
+│ └── main.jsx
+├── index.html
+├── vite.config.js
+└── package.json
+
+
+## 🗺️ Roadmap
+
+- [ ] Integrasi peta interaktif (Google Maps embed)
+- [ ] Animasi scroll-reveal per section
+- [ ] Dark mode toggle
+- [ ] Deploy ke Vercel
+
+## 📄 Lisensi
+
+Project ini dibuat untuk keperluan portfolio/contoh kerja freelance. Bebas digunakan sebagai referensi.
+
+---
+
+<div align="center">
+
+Dibuat dengan ☕ oleh **[nasyuwaikrima](https://github.com/nasyuwaikrima)**
+
+</div>
